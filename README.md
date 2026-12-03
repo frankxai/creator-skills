@@ -41,6 +41,28 @@ One command, ~30 seconds. Works with Claude Code, Cursor, Gemini CLI, Windsurf, 
 
 **Start here:** [`production-review`](skills/reviews/production-review/SKILL.md) — a user-invoked skill that grills your video plan (hook, destination, consistency, cost) before you spend a credit, then hands the winning brief to the router.
 
+## What people actually install
+
+Install counts read from the [skills.sh registry](https://www.skills.sh/frankxai/creator-skills) on **2026-12-03** — measured, not estimated.
+
+| Skill | Installs |
+| --- | ---: |
+| [arcanea-book-cover](skills/images/arcanea-book-cover/SKILL.md) | 22 |
+| [suno-ai-mastery](skills/music/suno-ai-mastery/SKILL.md) | 21 |
+| [suno-prompt-architect](skills/music/suno-prompt-architect/SKILL.md) | 21 |
+| [brand-voice](skills/brand/brand-voice/SKILL.md) | 19 |
+| [video-gen](skills/video/video-gen/SKILL.md) | 18 |
+| [video-engine-routing](skills/video/video-engine-routing/SKILL.md) | 18 |
+| [acos-visual-gen](skills/images/acos-visual-gen/SKILL.md) | 17 |
+| [production-review](skills/reviews/production-review/SKILL.md) | 17 |
+| [short-form-hooks](skills/growth/short-form-hooks/SKILL.md) | 3 |
+| [creator-launch](skills/growth/creator-launch/SKILL.md) | 3 |
+| [youtube-packaging](skills/growth/youtube-packaging/SKILL.md) | 2 |
+
+**161 installs across 11 skills.** The spread is the useful part: book covers and Suno
+prompting are installed roughly ten times more than the growth skills. If you are deciding
+where to start, start at the top of this table — that is where other people already are.
+
 ## 60 seconds, end to end
 
 The point of the pack is the decision before the render. This is a real run of
