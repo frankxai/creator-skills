@@ -3,15 +3,30 @@
 [![skills.sh](https://skills.sh/b/frankxai/creator-skills)](https://www.skills.sh/frankxai/creator-skills)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+![Creator Skills — route every AI tool into one pipeline](assets/creator-skills-card.svg)
+
 You subscribed to five AI tools and still can't ship a video a day. The missing piece is routing, not another model.
+
+## Install
+
+**One command. It is the same for every harness** — the CLI asks which one you are on, then
+writes the skills where that harness reads them.
 
 ```sh
 npx skills add frankxai/creator-skills
 ```
 
-This **is** the ACOS public skill pack. Contract: [`SKILLPACK.md`](./SKILLPACK.md). Do not install `agentic-creator-os` or awesome-* as a pack.
+| Harness | Then |
+| --- | --- |
+| **Claude Code** | Select Claude Code when prompted. Skills land in `.claude/skills/`. |
+| **Codex** | Select Codex when prompted. This is a skills pack, not a plugin — Codex plugins use a separate marketplace flow. |
+| **GitHub Copilot** | Select Copilot when prompted. |
+| **Cursor / Gemini CLI / Windsurf** | Same command, same prompt. |
 
-For Codex, use the same `npx skills add frankxai/creator-skills` command and select Codex when prompted. Codex plugins use a separate marketplace flow; this repository is a skills pack.
+Roughly 30 seconds, no clone, no build step. If a harness is missing from the prompt list,
+open an issue — that is a real gap, not a user error.
+
+This **is** the ACOS public skill pack. Contract: [`SKILLPACK.md`](./SKILLPACK.md). Do not install `agentic-creator-os` or awesome-* as a pack.
 
 ## Join the community
 
@@ -25,6 +40,35 @@ Our [code of conduct](CODE_OF_CONDUCT.md) applies to participation. [Support rou
 One command, ~30 seconds. Works with Claude Code, Cursor, Gemini CLI, Windsurf, and Codex. Creative-production skills — video routing, music, image generation, brand voice — not marketing-ops.
 
 **Start here:** [`production-review`](skills/reviews/production-review/SKILL.md) — a user-invoked skill that grills your video plan (hook, destination, consistency, cost) before you spend a credit, then hands the winning brief to the router.
+
+## 60 seconds, end to end
+
+The point of the pack is the decision before the render. This is a real run of
+`production-review`.
+
+**You type:**
+
+```text
+review my video plan: 90-second product demo, landscape, for our homepage.
+Opens with a slow pan across the desk, then I explain the three features,
+then a logo outro. Nobody has to stay consistent — it's just the product.
+```
+
+**It comes back:**
+
+| Interrogation | Verdict | Finding |
+| --- | --- | --- |
+| Hook — first two seconds | **KILL** | A slow pan is a warm-up, not a hook. There is no reason to still be watching at second 3. |
+| Destination fit | **SOFT** | 90s landscape on a homepage autoplays muted with no sound — your explanation is the whole payload and it is silent. |
+| Identity & consistency | **GO** | Single product, one-shot is fine. But "the product" drifts between shots unless you pin one reference image. |
+| Cost & scale | **SOFT** | Three features × 3 variations × retries is ~27 generations before you have a homepage asset. |
+
+**Verdict: rework the brief, do not generate.** The skill then hands a corrected brief to
+`video-gen`: open on the product's *result* for the first 1.5 seconds, cut the explanation
+to on-screen text so it survives mute, pin one reference image for the product, and render
+one 15-second cut first to prove the hook before spending the other 26 generations.
+
+That rework is the product. It costs nothing and it saves the credit spend.
 
 ## Catalog
 
@@ -80,6 +124,18 @@ elsewhere genuinely wins.
 ## Newsletter
 
 One new skill every week, with the problem it solves. [Subscribe →](https://www.frankx.ai/newsletter?utm_source=github&utm_medium=readme&utm_campaign=creator-skills)
+
+## Contributors
+
+Skills get better when someone else breaks them first. Merged contributions are credited
+here and in the release note that ships them.
+
+<!-- Add each merged contributor, named and linked. -->
+- Frank Riemer ([@frankxai](https://github.com/frankxai)) — maintainer
+
+Want your name here? [`CONTRIBUTING.md`](CONTRIBUTING.md) explains the shape of a good pull
+request: one skill or one fix, a reproducible example, and the service or cost requirement
+stated up front.
 
 ## License
 
