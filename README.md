@@ -28,6 +28,12 @@ open an issue — that is a real gap, not a user error.
 
 This **is** the ACOS public skill pack. Contract: [`SKILLPACK.md`](./SKILLPACK.md). Do not install `agentic-creator-os` or awesome-* as a pack.
 
+<!-- door:start -->
+
+> **Should creative production be the first evaluated pack?** These skills stay free. We are testing a paid tier of skills that arrive with their eval suite and the run output, so you can see where each one fails before you install it. If you would pay for creator skills delivered that way, [join the list and say which skill should go first](https://www.frankx.ai/waitlist?intent=creator-skills&utm_source=github&utm_medium=readme&utm_campaign=creator-skills). Two steps, every question skippable. No price is set for the evaluated pack yet.
+
+<!-- door:end -->
+
 ## Join the community
 
 - [Ask a question or share a finished workflow](https://github.com/frankxai/claude-skills-library/discussions) in the shared skills discussion space. Name the skill and destination, and share only work you have permission to show.
