@@ -115,6 +115,9 @@ Two kinds of skills. **User-invoked** ones you run deliberately — a review you
 | [short-form-hooks](skills/growth/short-form-hooks/SKILL.md) | growth | model-invoked | writing or testing the first two seconds of a Reel, TikTok or Short |
 | [youtube-packaging](skills/growth/youtube-packaging/SKILL.md) | growth | model-invoked | choosing a YouTube title, thumbnail brief and first 30 seconds as one promise |
 | [brand-voice](skills/brand/brand-voice/SKILL.md) | brand | model-invoked | writing or reviewing anything that must sound like YOUR brand |
+| [design-system-token-lock](skills/design/design-system-token-lock/SKILL.md) | design | model-invoked | locking UI references, machined or calibrated tokens, WCAG AA contrast, and anti-averaging checks before writing UI |
+| [interactive-svg-motion-blueprint](skills/design/interactive-svg-motion-blueprint/SKILL.md) | design | model-invoked | authoring data-driven interactive SVG schematic plates with prefers-reduced-motion parity and zero decorative bloat |
+| [media-provenance-packet](skills/media/media-provenance-packet/SKILL.md) | media | model-invoked | building intent-led media packets with native-first routing, provenance fields, and a Higgsfield approved-plan gate |
 
 ## How the video lane works
 
