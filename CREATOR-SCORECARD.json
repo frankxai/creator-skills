@@ -1,0 +1,248 @@
+{
+  "schemaVersion": "1.0.0",
+  "validator": "scripts/validate-creator-skills.mjs",
+  "budgets": {
+    "turn0FrontmatterTokensMax": 250,
+    "totalSkillTokensMax": 2400,
+    "descriptionCharsMin": 20,
+    "descriptionCharsMax": 1024
+  },
+  "summary": {
+    "totalSkills": 14,
+    "passedSkills": 14,
+    "failedSkills": 0,
+    "frontierSkills": 3,
+    "frontierStrictPassed": 3,
+    "totalErrors": 0,
+    "totalWarnings": 1,
+    "totalTurn0FrontmatterTokens": 1719,
+    "totalSkillTokens": 20426
+  },
+  "skills": [
+    {
+      "name": "brand-voice",
+      "category": "brand",
+      "path": "skills/brand/brand-voice/SKILL.md",
+      "tier": "standard",
+      "status": "pass",
+      "turn0FrontmatterTokens": 82,
+      "bodyTokens": 931,
+      "totalTokens": 1015,
+      "descriptionLength": 292,
+      "companionFiles": [
+        "references/voice-frameworks.md"
+      ],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "name": "design-system-token-lock",
+      "category": "design",
+      "path": "skills/design/design-system-token-lock/SKILL.md",
+      "tier": "frontier",
+      "status": "pass",
+      "turn0FrontmatterTokens": 111,
+      "bodyTokens": 984,
+      "totalTokens": 1097,
+      "descriptionLength": 306,
+      "companionFiles": [
+        "evals/adversarial-no-trigger.md",
+        "evals/normal-case.md",
+        "examples/example-run.md"
+      ],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "name": "interactive-svg-motion-blueprint",
+      "category": "design",
+      "path": "skills/design/interactive-svg-motion-blueprint/SKILL.md",
+      "tier": "frontier",
+      "status": "pass",
+      "turn0FrontmatterTokens": 116,
+      "bodyTokens": 868,
+      "totalTokens": 986,
+      "descriptionLength": 319,
+      "companionFiles": [
+        "evals/adversarial-no-trigger.md",
+        "evals/normal-case.md",
+        "examples/example-run.md"
+      ],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "name": "creator-launch",
+      "category": "growth",
+      "path": "skills/growth/creator-launch/SKILL.md",
+      "tier": "standard",
+      "status": "pass",
+      "turn0FrontmatterTokens": 178,
+      "bodyTokens": 1530,
+      "totalTokens": 1710,
+      "descriptionLength": 576,
+      "companionFiles": [
+        "evals/evals.json"
+      ],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "name": "short-form-hooks",
+      "category": "growth",
+      "path": "skills/growth/short-form-hooks/SKILL.md",
+      "tier": "standard",
+      "status": "pass",
+      "turn0FrontmatterTokens": 169,
+      "bodyTokens": 1487,
+      "totalTokens": 1659,
+      "descriptionLength": 551,
+      "companionFiles": [
+        "evals/evals.json"
+      ],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "name": "youtube-packaging",
+      "category": "growth",
+      "path": "skills/growth/youtube-packaging/SKILL.md",
+      "tier": "standard",
+      "status": "pass",
+      "turn0FrontmatterTokens": 172,
+      "bodyTokens": 1559,
+      "totalTokens": 1733,
+      "descriptionLength": 555,
+      "companionFiles": [
+        "evals/evals.json"
+      ],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "name": "acos-visual-gen",
+      "category": "images",
+      "path": "skills/images/acos-visual-gen/SKILL.md",
+      "tier": "standard",
+      "status": "pass",
+      "turn0FrontmatterTokens": 87,
+      "bodyTokens": 993,
+      "totalTokens": 1082,
+      "descriptionLength": 310,
+      "companionFiles": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "name": "arcanea-book-cover",
+      "category": "images",
+      "path": "skills/images/arcanea-book-cover/SKILL.md",
+      "tier": "standard",
+      "status": "pass",
+      "turn0FrontmatterTokens": 102,
+      "bodyTokens": 2065,
+      "totalTokens": 2169,
+      "descriptionLength": 370,
+      "companionFiles": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "name": "media-provenance-packet",
+      "category": "media",
+      "path": "skills/media/media-provenance-packet/SKILL.md",
+      "tier": "frontier",
+      "status": "pass",
+      "turn0FrontmatterTokens": 113,
+      "bodyTokens": 1008,
+      "totalTokens": 1123,
+      "descriptionLength": 321,
+      "companionFiles": [
+        "evals/adversarial-no-trigger.md",
+        "evals/normal-case.md",
+        "examples/example-run.md"
+      ],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "name": "suno-ai-mastery",
+      "category": "music",
+      "path": "skills/music/suno-ai-mastery/SKILL.md",
+      "tier": "standard",
+      "status": "warn",
+      "turn0FrontmatterTokens": 88,
+      "bodyTokens": 2522,
+      "totalTokens": 2612,
+      "descriptionLength": 301,
+      "companionFiles": [
+        "SOURCE.md",
+        "atlas_music.py",
+        "muapi_music.py",
+        "test_atlas_music.py"
+      ],
+      "errors": [],
+      "warnings": [
+        "total SKILL.md token estimate 2612 exceeds budget (2400)"
+      ]
+    },
+    {
+      "name": "suno-prompt-architect",
+      "category": "music",
+      "path": "skills/music/suno-prompt-architect/SKILL.md",
+      "tier": "standard",
+      "status": "pass",
+      "turn0FrontmatterTokens": 72,
+      "bodyTokens": 1527,
+      "totalTokens": 1601,
+      "descriptionLength": 229,
+      "companionFiles": [
+        "SOURCE.md"
+      ],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "name": "production-review",
+      "category": "reviews",
+      "path": "skills/reviews/production-review/SKILL.md",
+      "tier": "standard",
+      "status": "pass",
+      "turn0FrontmatterTokens": 114,
+      "bodyTokens": 800,
+      "totalTokens": 915,
+      "descriptionLength": 401,
+      "companionFiles": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "name": "video-engine-routing",
+      "category": "video",
+      "path": "skills/video/video-engine-routing/SKILL.md",
+      "tier": "standard",
+      "status": "pass",
+      "turn0FrontmatterTokens": 141,
+      "bodyTokens": 893,
+      "totalTokens": 1036,
+      "descriptionLength": 507,
+      "companionFiles": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "name": "video-gen",
+      "category": "video",
+      "path": "skills/video/video-gen/SKILL.md",
+      "tier": "standard",
+      "status": "pass",
+      "turn0FrontmatterTokens": 174,
+      "bodyTokens": 1513,
+      "totalTokens": 1688,
+      "descriptionLength": 649,
+      "companionFiles": [],
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}
