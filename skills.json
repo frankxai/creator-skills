@@ -15,7 +15,10 @@
         "brand-voice",
         "creator-launch",
         "short-form-hooks",
-        "youtube-packaging"
+        "youtube-packaging",
+        "design-system-token-lock",
+        "interactive-svg-motion-blueprint",
+        "media-provenance-packet"
       ]
     }
   ]
